@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/top-10-herramientas",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a top-10-herramientas",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/top-10-herramientas.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://losnegocios.mx/top-10-herramientas-marketing/"
+    },
+    "homepage": "https://losnegocios.mx/top-10-herramientas-marketing/"
+}
